@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroTech - Inovação no Campo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">Agro<span>Tech</span></div>
+        <nav aria-label="Navegação principal">
+            <ul class="nav-links">
+                <li><a href="#solucoes">Soluções</a></li>
+                <li><a href="#dashboard">Monitoramento</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1>Tecnologia Inteligente para o Agronegócio</h1>
+                <p>Otimize sua produção, economize recursos e monitore sua lavoura em tempo real com nossa plataforma de IA aplicada ao campo.</p>
+                <a href="#dashboard" class="btn-primary">Ver Demonstração</a>
+            </div>
+        </section>
+
+        <section id="solucoes" class="solutions-section">
+            <h2>Nossas Soluções</h2>
+            <div class="card-grid">
+                <article class="card">
+                    <h3>Sensores IoT</h3>
+                    <p>Análise de solo e umidade em tempo real diretamente no seu smartphone.</p>
+                </article>
+                <article class="card">
+                    <h3>Previsão por IA</h3>
+                    <p>Algoritmos avançados que prevêem pragas e mudanças climáticas bruscas.</p>
+                </article>
+                <article class="card">
+                    <h3>Drones de Precisão</h3>
+                    <p>Mapeamento aéreo térmico para aplicação exata de insumos.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="dashboard" class="dashboard-section">
+            <h2>Simulador de Umidade do Solo</h2>
+            <p>Clique no botão para simular a leitura atual dos sensores de campo.</p>
+            
+            <div class="status-container" aria-live="polite">
+                <p>Status atual: <strong id="status-texto">Aguardando leitura...</strong></p>
+                <div class="progress-bar-container">
+                    <div id="barra-progresso" class="progress-bar"></div>
+                </div>
+            </div>
+
+            <button id="btn-atualizar" class="btn-secondary">Atualizar Sensores</button>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 AgroTech Inovações S.A. Desenvolvido com ética e acessibilidade.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
